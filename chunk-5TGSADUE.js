@@ -1,1 +1,0 @@
-import{y as n}from"./chunk-U2A3OUKX.js";import{ga as i,ub as t}from"./chunk-XH7EQUCG.js";var c=class r{currencyService=i(n);transform(e){return this.currencyService.format(e)}static \u0275fac=function(a){return new(a||r)};static \u0275pipe=t({name:"currencyFormat",type:r,pure:!1})};export{c as a};
